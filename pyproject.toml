@@ -1,3 +1,14 @@
+[project]
+name = "pdpa-masking-website"
+version = "0.1.0"
+requires-python = ">=3.12"
+# Keep in sync with requirements.txt (used by Docker). Vercel reads this list.
+dependencies = [
+    "Django==5.0.6",
+    "django-environ==0.11.2",
+    "whitenoise==6.7.0",
+]
+
 [tool.ruff]
 line-length = 100
 target-version = "py312"
